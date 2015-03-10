@@ -1,14 +1,14 @@
 # Welcome to the PSG wiki!
 ### This week's Notes:
 
-**20150310**
-<pre>
-We'll be reading to Chapter 7-9, we've left off at Chapter 6.
-The following week we plan to read 10 - 14
-The week following we plan to read 15 - 18
-We'll see how many chapters we can cover a week based on group feedback and interest. 
-Bring your book and bring some code!
-</pre>
+<p>**20150310**
+<p>
+We'll be reading to Chapter 7-9, we've left off at Chapter 6.<br>
+The following week we plan to read 10 - 14<br>
+The week following we plan to read 15 - 18<br>
+We'll see how many chapters we can cover a week based on group feedback and interest. <br>
+Bring your book/e-book/pdf and bring some code!<br>
+
 
 **20150303**
 <pre>

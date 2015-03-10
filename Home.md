@@ -2,10 +2,20 @@
 ### This week's Notes:
 
 **20150310**
-We'll be reading to Chapter 9, we've left off at Chapter 6.
+<pre>
+We'll be reading to Chapter 7-9, we've left off at Chapter 6.
+The following week we plan to read 10 - 14
+The week following we plan to read 15 - 18
+We'll see how many chapters we can cover a week based on group feedback and interest. 
+Bring your book and bring some code!
+</pre>
+
+**20150303**
+<pre>
+We plan to read chapters 4-7
 
 Please bring some actual code you've tested or an example you're working on from another project.
-
+</pre>
 
 
 ## Introduction Email ##

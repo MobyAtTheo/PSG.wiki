@@ -1,15 +1,14 @@
-Welcome to the PSG wiki!
+# Welcome to the PSG wiki!
+### This week's Notes:
 
-This week's Notes:
-
-### 20150310
+**20150310**
 We'll be reading to Chapter 9, we've left off at Chapter 6.
 
 Please bring some actual code you've tested or an example you're working on from another project.
 
 
 
-##### Introduction Email #####
+## Introduction Email ##
 
 We’ll be using the Think Python by Allen B. Downey as the study guide.  This book is available for free under the Creative Commons License.
 
@@ -34,11 +33,11 @@ o	The latest version of Python3 is 3.4.2, please use this version if you are com
 •	IDLE will be used for the class editor (yes there are many other editors, this one ships with Python’s “batteries included” mindset and is easy to use.)
 
 
-Mark O’Brien
+Mark O&#39;Brien <br>
 Senior Network Engineer
 
 
-Resources
+## Resources
 
  
 http://www.greenteapress.com/thinkpython/ 
